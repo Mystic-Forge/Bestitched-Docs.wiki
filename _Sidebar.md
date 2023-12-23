@@ -2,7 +2,9 @@
   - [Controls](controls)
 - [Gameplay](gameplay)
   - [Environmental Conditions](environmental-conditions)
+  - [Events](events)
   - [Resources](resources)
+  - [Recipes](recipes)
 - File Formats
   - [Selection Tables](selection-tables)
   - [Tile Definition](tile-definition)
