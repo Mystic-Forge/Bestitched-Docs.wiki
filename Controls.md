@@ -1,0 +1,9 @@
+- Move - WASD
+- Jump - Space
+- Roll - Shift
+- Light Attack - L-Click
+- Heavy Attack - R-Click
+- Select Enemy/Structure - Ctrl + L-Click
+- Cycle Selected Enemies - Ctrl + Scroll
+- Toggle Build Mode - B
+- Build Menu - Tab
