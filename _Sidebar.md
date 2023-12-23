@@ -1,6 +1,6 @@
 <details><summary>Overview</summary>
 
-**[Overview](overview)**
+> **[Overview](overview)**
 
 </details>
 
@@ -8,7 +8,7 @@
 
 <summary>File Formats</summary>
 
-**[Selection Tables](selection-tables)**<br>
-**[Tile Definition](tile-definition)**<br>
+> **[Selection Tables](selection-tables)**<br>
+> **[Tile Definition](tile-definition)**<br>
 
 </details>
