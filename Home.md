@@ -1,29 +1,6 @@
 # Bestitched
 Rogue-like survival game where you start in a chunk of land with nothing but an unpowered portal. You start with an exploration token. Each time you spend an exploration token to uncover a new chunk of land a wave on enemies will spawn from the boundaries of the explored map. Uncovering land is required to locate generators and shops. Generators need to be connected to the portal to progress. Shops will provide new items and buffs to help with the waves of enemies.
 
-## Recipes
-### Conveyor belt
-Transports items.
-- 1 Wood
-- 1 Thread
-
-### Soul pipes
-Transports soul
-- 1 Cog
-
-### Soulflame torch
-Takes soul and produces light, uncovering fog.
-- 1 Wood
-- 1 Soul
-
-### Small Lamp
-Takes power through pilons and produces light, uncovering mroe fog than a soulflame torch.
-- 3 Wood
-- 1 Crystal
-
-### Power Generator
-- Takes soul through pipes and produces electricity that can be connected with pilons
-
 ## Events
 ### Earthquakes
 Structures will be damaged or destroyed at random
