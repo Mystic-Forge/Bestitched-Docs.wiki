@@ -2,7 +2,7 @@
 
 <summary>File Formats</summary>
 
-- [Selection Tables](selection-tables)
-- [Tile Definition](tile-definition)
+**[Selection Tables](selection-tables)**<br>
+**[Tile Definition](tile-definition)**<br>
 
 </details>
