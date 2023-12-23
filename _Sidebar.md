@@ -1,12 +1,8 @@
-<details><summary>Bestitched</summary>
-
-> **[Overview](overview)**
-
-</details>
-
-<details><summary>File Formats</summary>
-
-> **[Selection Tables](selection-tables)**<br>
-> **[Tile Definition](tile-definition)**<br>
-
-</details>
+- [Overview](overview)
+  - [Controls](controls)
+- [Gameplay](gameplay)
+  - [Environmental Conditions](environmental-conditions)
+  - [Resources](resources)
+- File Formats
+  - [Selection Tables](selection-tables)
+  - [Tile Definition](tile-definition)
